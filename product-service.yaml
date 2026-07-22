@@ -1,2 +1,9 @@
 server:
  port: 8081
+
+spring:
+ cache:
+   type: redis
+   redis:
+     time-to-live: 300000
+     cache-null-values: false
